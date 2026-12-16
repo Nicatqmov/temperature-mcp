@@ -66,7 +66,6 @@ To try the tools by hand: `mcp dev server.py` (opens MCP Inspector, needs Node.j
 
 ## Things I ran into
 
-- My first version of the "city not found" check was wrong and returned an error for every city. The agent retried with "Baku, Azerbaijan" and then said the service looked broken instead of making up a number. After that I changed all errors to JSON with a hint about what to try next.
 - The tool docstrings in `server.py` are what the model reads to pick a tool, so they matter more than normal docstrings.
 - Don't `print()` in a stdio MCP server. stdout is the protocol channel and it breaks the connection.
 - `mcp` 2.x renamed `FastMCP` to `MCPServer`, so a lot of older examples online don't run anymore.
